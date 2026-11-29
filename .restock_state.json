@@ -2055,11 +2055,9 @@
     "1975208-bulldog-zip-hoodie-black",
     "1975208-bulldog-zip-hoodie-navy"
   ],
-  "last_check_at": "2026-11-29T08:45:34.724289+00:00",
-  "workflow_run_id": "46240539366",
+  "last_check_at": "2026-11-29T08:46:13.675424+00:00",
+  "workflow_run_id": "46244152778",
   "workflow_event": "workflow_dispatch",
-  "check_errors": [
-    "New Arrivals: HTTPError"
-  ],
-  "last_complete_check_at": "2026-11-29T08:20:38.453890+00:00"
+  "check_errors": [],
+  "last_complete_check_at": "2026-11-29T08:46:14.477529+00:00"
 }
