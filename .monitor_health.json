@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-04T14:49:22.451110+00:00",
-  "workflow_run_id": "47350027461",
+  "checked_at": "2026-12-04T14:49:42.021064+00:00",
+  "workflow_run_id": "47358040904",
   "workflow_event": "workflow_dispatch",
-  "cycle": 10,
+  "cycle": 1,
   "interval_seconds": 300,
   "chrome_hearts": {
     "ok": true,
     "exit_code": 0
   },
   "stussy": {
-    "ok": true,
-    "exit_code": 0
+    "ok": false,
+    "exit_code": 1
   }
 }
