@@ -2105,9 +2105,11 @@
     "srt001051-cdg-hoodie-black",
     "srt002051-cdg-ls-tee-black"
   ],
-  "last_check_at": "2026-12-07T12:13:44.597802+00:00",
-  "workflow_run_id": "47810451615",
+  "last_check_at": "2026-12-07T12:14:02.930378+00:00",
+  "workflow_run_id": "47817892893",
   "workflow_event": "workflow_dispatch",
-  "check_errors": [],
+  "check_errors": [
+    "New Arrivals: HTTPError"
+  ],
   "last_complete_check_at": "2026-12-07T12:13:45.070774+00:00"
 }
