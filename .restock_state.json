@@ -2099,9 +2099,9 @@
     "1925214-stock-link-hoodie-navy",
     "1975208-bulldog-zip-hoodie-black"
   ],
-  "last_check_at": "2026-12-10T11:12:02.260870+00:00",
+  "last_check_at": "2026-12-10T11:17:02.260519+00:00",
   "workflow_run_id": "48532911267",
   "workflow_event": "workflow_dispatch",
   "check_errors": [],
-  "last_complete_check_at": "2026-12-10T11:12:03.054607+00:00"
+  "last_complete_check_at": "2026-12-10T11:17:03.117795+00:00"
 }
