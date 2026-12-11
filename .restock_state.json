@@ -43,16 +43,12 @@
     "15142746816880",
     "15173110235504",
     "15173119377776",
-    "15173129175408",
     "15173140316528",
     "15173140840816",
     "15173141922160",
     "15173142643056",
     "15173144969584",
     "15173147984240",
-    "15173199855984",
-    "15173200445808",
-    "15173201494384",
     "15184006283632",
     "15229769286000",
     "15291402092912"
@@ -2080,7 +2076,6 @@
     "1905202-dice-clock-tee-ash-heather",
     "1905202-dice-clock-tee-black",
     "1905202-dice-clock-tee-white",
-    "1905206-derby-tee-black",
     "1905210-triple-crown-tee-faded-black",
     "1905210-triple-crown-tee-midnight",
     "1905210-triple-crown-tee-natural",
@@ -2088,14 +2083,11 @@
     "1905214-stock-link-tee-black",
     "1905214-stock-link-tee-white",
     "1925214-stock-link-hoodie-ash-heather",
-    "1975203-peace-increased-zip-hoodie-navy",
-    "43080001-stussy-dr-martens-7735-boot-black",
-    "44105200-stussy-dr-martens-7735-boot-umber-brown",
-    "44106200-stussy-dr-martens-7735-boot-desert-brown"
+    "1975203-peace-increased-zip-hoodie-navy"
   ],
-  "last_check_at": "2026-12-11T16:13:02.249711+00:00",
+  "last_check_at": "2026-12-11T16:18:02.198687+00:00",
   "workflow_run_id": "48818566424",
   "workflow_event": "workflow_dispatch",
   "check_errors": [],
-  "last_complete_check_at": "2026-12-11T16:13:03.333806+00:00"
+  "last_complete_check_at": "2026-12-11T16:18:03.036180+00:00"
 }
