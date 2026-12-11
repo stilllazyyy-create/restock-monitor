@@ -46,6 +46,9 @@
     "15173144969584",
     "15173147984240",
     "15173163123056",
+    "15173199855984",
+    "15173200445808",
+    "15173201494384",
     "15184006283632",
     "15229769286000"
   ],
@@ -1594,6 +1597,9 @@
     "15173185569136",
     "15173187797360",
     "15173188682096",
+    "15173199855984",
+    "15173200445808",
+    "15173201494384",
     "15184006283632",
     "15196523397488",
     "15196527264112",
@@ -2013,6 +2019,9 @@
     "3904071-cdg-world-tour-tee-white",
     "3904072-cdg-stripes-tee-white",
     "3974074-cdg-8485-zip-hoodie-ash-heather",
+    "43080001-stussy-dr-martens-7735-boot-black",
+    "44105200-stussy-dr-martens-7735-boot-umber-brown",
+    "44106200-stussy-dr-martens-7735-boot-desert-brown",
     "srj001051-cdg-coaches-jacket-black",
     "srk201051-cdg-tote-bag-black",
     "srk401051-cdg-scarf-black",
@@ -2061,11 +2070,14 @@
     "1905214-stock-link-tee-black",
     "1905214-stock-link-tee-white",
     "1975203-peace-increased-zip-hoodie-navy",
-    "1975208-bulldog-zip-hoodie-black"
+    "1975208-bulldog-zip-hoodie-black",
+    "43080001-stussy-dr-martens-7735-boot-black",
+    "44105200-stussy-dr-martens-7735-boot-umber-brown",
+    "44106200-stussy-dr-martens-7735-boot-desert-brown"
   ],
-  "last_check_at": "2026-12-11T15:58:02.297572+00:00",
+  "last_check_at": "2026-12-11T16:03:02.399631+00:00",
   "workflow_run_id": "48818566424",
   "workflow_event": "workflow_dispatch",
   "check_errors": [],
-  "last_complete_check_at": "2026-12-11T15:58:03.144428+00:00"
+  "last_complete_check_at": "2026-12-11T16:03:04.154370+00:00"
 }
