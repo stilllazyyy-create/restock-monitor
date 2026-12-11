@@ -48,6 +48,9 @@
     "15173142643056",
     "15173144969584",
     "15173147984240",
+    "15173199855984",
+    "15173200445808",
+    "15173201494384",
     "15184006283632",
     "15291402092912"
   ],
@@ -2079,11 +2082,14 @@
     "1905214-stock-link-tee-black",
     "1905214-stock-link-tee-white",
     "1925214-stock-link-hoodie-ash-heather",
-    "1975203-peace-increased-zip-hoodie-navy"
+    "1975203-peace-increased-zip-hoodie-navy",
+    "43080001-stussy-dr-martens-7735-boot-black",
+    "44105200-stussy-dr-martens-7735-boot-umber-brown",
+    "44106200-stussy-dr-martens-7735-boot-desert-brown"
   ],
-  "last_check_at": "2026-12-11T16:58:19.124281+00:00",
+  "last_check_at": "2026-12-11T17:03:18.923623+00:00",
   "workflow_run_id": "48827159134",
   "workflow_event": "workflow_dispatch",
   "check_errors": [],
-  "last_complete_check_at": "2026-12-11T16:58:19.715878+00:00"
+  "last_complete_check_at": "2026-12-11T17:03:19.406506+00:00"
 }
