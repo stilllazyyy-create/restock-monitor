@@ -2087,9 +2087,9 @@
     "44105200-stussy-dr-martens-7735-boot-umber-brown",
     "44106200-stussy-dr-martens-7735-boot-desert-brown"
   ],
-  "last_check_at": "2026-12-13T09:09:30.331925+00:00",
-  "workflow_run_id": "49086866309",
+  "last_check_at": "2026-12-13T09:09:46.260676+00:00",
+  "workflow_run_id": "49091029300",
   "workflow_event": "workflow_dispatch",
   "check_errors": [],
-  "last_complete_check_at": "2026-12-13T09:09:31.129948+00:00"
+  "last_complete_check_at": "2026-12-13T09:09:46.901338+00:00"
 }
