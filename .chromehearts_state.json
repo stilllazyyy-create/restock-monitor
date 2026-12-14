@@ -1,10 +1,10 @@
 {
   "initialized": true,
-  "last_check_at": "2026-12-14T17:55:54.968421+00:00",
+  "last_check_at": "2026-12-14T18:00:54.967137+00:00",
   "previous_check_gap_seconds": 300,
   "workflow_run_id": "49349651249",
   "workflow_event": "workflow_dispatch",
-  "last_complete_check_at": "2026-12-14T17:55:57.236886+00:00",
+  "last_complete_check_at": "2026-12-14T18:00:58.559510+00:00",
   "failed_categories": {},
   "known_categories": [
     "/baccarat",
@@ -15,6 +15,7 @@
     "/intimates",
     "/scarf",
     "/scents",
+    "/silichrome",
     "/slippers",
     "/socks",
     "/sports-mesh"
@@ -24,6 +25,7 @@
     "/boxers-leggings",
     "/intimates",
     "/scents",
+    "/silichrome",
     "/socks"
   ],
   "current_products_by_category": {
@@ -81,7 +83,10 @@
     "/sports-mesh": [],
     "/slippers": [],
     "/eyewear": [],
-    "/hoodie": []
+    "/hoodie": [],
+    "/silichrome": [
+      "/silichrome/silichrome-cross-pendant-and-bs-fleur-pendant/175364_216257.html"
+    ]
   },
   "ever_seen_products_by_category": {
     "/baccarat": [
@@ -169,6 +174,9 @@
       "/hoodie/blue-glitter-hoodie/152701BLKMED754.html",
       "/hoodie/blue-glitter-hoodie/152701BLKXSM754.html",
       "/hoodie/blue-glitter-hoodie/152701BLKXXX754.html"
+    ],
+    "/silichrome": [
+      "/silichrome/silichrome-cross-pendant-and-bs-fleur-pendant/175364_216257.html"
     ]
   }
 }
