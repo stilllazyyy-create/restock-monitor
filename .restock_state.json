@@ -2073,11 +2073,12 @@
     "44105200-stussy-dr-martens-7735-boot-umber-brown",
     "44106200-stussy-dr-martens-7735-boot-desert-brown"
   ],
-  "last_check_at": "2026-12-16T23:56:51.169124+00:00",
-  "workflow_run_id": "49928915249",
+  "last_check_at": "2026-12-16T23:57:08.548772+00:00",
+  "workflow_run_id": "49936519209",
   "workflow_event": "workflow_dispatch",
   "check_errors": [
-    "Skulls Tee: HTTPError"
+    "Skulls Tee: HTTPError",
+    "New Arrivals: HTTPError"
   ],
   "last_complete_check_at": "2026-12-16T23:41:52.228579+00:00"
 }
