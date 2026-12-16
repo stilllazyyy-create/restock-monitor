@@ -1,10 +1,10 @@
 {
   "initialized": true,
-  "last_check_at": "2026-12-16T05:50:05.350899+00:00",
-  "previous_check_gap_seconds": 15,
+  "last_check_at": "2026-12-16T05:55:05.351596+00:00",
+  "previous_check_gap_seconds": 300,
   "workflow_run_id": "49729636383",
   "workflow_event": "workflow_dispatch",
-  "last_complete_check_at": "2026-12-16T05:50:07.643779+00:00",
+  "last_complete_check_at": "2026-12-16T05:55:07.450318+00:00",
   "failed_categories": {},
   "known_categories": [
     "/baccarat",
@@ -52,8 +52,7 @@
       "/intimates/ch-plus-tights/092826AI6XXXXXX.html",
       "/intimates/lace-high-waisted-brief/201583AFWXXX033.html",
       "/intimates/lace-teddy/201585AFWXXX030.html",
-      "/intimates/lace-thong/201635AFWXXX033.html",
-      "/intimates/lace-underwire-bra/202334AFWXXX030.html"
+      "/intimates/lace-thong/201635AFWXXX033.html"
     ],
     "/scents": [
       "/scents/22-eau-de-parfum/162006CRYXXX271.html",
