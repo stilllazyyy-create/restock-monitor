@@ -22,13 +22,11 @@
     "14855142965616",
     "15046687129968",
     "15065328746864",
-    "15065329631600",
     "15065330483568",
     "15065330909552",
     "15065330975088",
     "15065331630448",
     "15065333596528",
-    "15065335103856",
     "15065337069936",
     "15065343164784",
     "15095376314736",
@@ -36,9 +34,6 @@
     "15133166305648",
     "15133168533872",
     "15133169058160",
-    "15142743146864",
-    "15142743277936",
-    "15142743409008",
     "15173110235504",
     "15173119377776",
     "15173140316528",
@@ -2042,7 +2037,6 @@
   ],
   "new_arrivals_handles": [
     "1110396-moleskin-hooded-overshirt-black",
-    "1110405-brushed-wool-western-shirt-black",
     "112378-boxer-short-3-pack-multi",
     "1140401-s-mesh-jersey-black",
     "1140406-hooded-utility-pullover-camo",
@@ -2054,7 +2048,6 @@
     "115880-gore-tex-guide-shell-black",
     "115989-fur-lined-flight-bomber-snow-camo",
     "116599t-big-ol-jean-denim-rinsed-indigo",
-    "117300-camo-jacquard-sweater-camo",
     "117319-brushed-cashmere-quarter-zip-burgundy",
     "1311107-9twenty-basic-cap-black",
     "1321262-basic-stussy-cuff-beanie-black",
@@ -2071,9 +2064,6 @@
     "1905022-8-ball-tee-faded-black",
     "1905022-8-ball-tee-midnight",
     "1905022-8-ball-tee-natural",
-    "1905202-dice-clock-tee-ash-heather",
-    "1905202-dice-clock-tee-black",
-    "1905202-dice-clock-tee-white",
     "1905210-triple-crown-tee-faded-black",
     "1905210-triple-crown-tee-midnight",
     "1905210-triple-crown-tee-natural",
@@ -2085,9 +2075,11 @@
     "44105200-stussy-dr-martens-7735-boot-umber-brown",
     "44106200-stussy-dr-martens-7735-boot-desert-brown"
   ],
-  "last_check_at": "2026-12-16T23:41:51.418840+00:00",
+  "last_check_at": "2026-12-16T23:46:51.166722+00:00",
   "workflow_run_id": "49928915249",
   "workflow_event": "workflow_dispatch",
-  "check_errors": [],
+  "check_errors": [
+    "Skulls Tee: HTTPError"
+  ],
   "last_complete_check_at": "2026-12-16T23:41:52.228579+00:00"
 }
