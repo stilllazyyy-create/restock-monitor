@@ -35,6 +35,9 @@
     "15133166240112",
     "15133166305648",
     "15133169058160",
+    "15142746653040",
+    "15142746751344",
+    "15142746816880",
     "15173110235504",
     "15173119377776",
     "15173140316528",
@@ -2073,14 +2076,16 @@
     "1905214-stock-link-tee-black",
     "1905214-stock-link-tee-olive",
     "1905214-stock-link-tee-white",
+    "1975203-peace-increased-zip-hoodie-ash-heather",
+    "1975203-peace-increased-zip-hoodie-black",
+    "1975203-peace-increased-zip-hoodie-navy",
     "43080001-stussy-dr-martens-7735-boot-black"
   ],
-  "last_check_at": "2026-12-17T00:42:08.599618+00:00",
-  "workflow_run_id": "49936519209",
+  "last_check_at": "2026-12-17T00:42:51.548808+00:00",
+  "workflow_run_id": "49943869017",
   "workflow_event": "workflow_dispatch",
   "check_errors": [
-    "Skulls Tee: HTTPError",
-    "New Arrivals: HTTPError"
+    "Skulls Tee: HTTPError"
   ],
   "last_complete_check_at": "2026-12-16T23:41:52.228579+00:00"
 }
