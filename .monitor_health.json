@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T08:15:13.723208+00:00",
-  "workflow_run_id": "49999866383",
-  "workflow_event": "schedule",
-  "cycle": 10,
+  "checked_at": "2026-12-17T08:15:28.756361+00:00",
+  "workflow_run_id": "50001246336",
+  "workflow_event": "workflow_dispatch",
+  "cycle": 1,
   "interval_seconds": 300,
   "chrome_hearts": {
     "ok": true,
