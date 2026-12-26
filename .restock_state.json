@@ -2083,13 +2083,12 @@
     "1975203-peace-increased-zip-hoodie-navy",
     "43080001-stussy-dr-martens-7735-boot-black"
   ],
-  "last_check_at": "2026-12-26T13:32:06.759172+00:00",
+  "last_check_at": "2026-12-26T13:37:06.557231+00:00",
   "workflow_run_id": "51954251876",
   "workflow_event": "workflow_dispatch",
   "check_errors": [
     "Skulls Tee: HTTPError",
     "Always World Tour Tee Black: HTTPError",
-    "Always World Tour Tee White: HTTPError",
     "Basic Stussy Thermal: HTTPError",
     "New Arrivals: HTTPError"
   ],
