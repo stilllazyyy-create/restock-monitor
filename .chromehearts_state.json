@@ -1,10 +1,10 @@
 {
   "initialized": true,
-  "last_check_at": "2026-12-26T20:22:13.086466+00:00",
+  "last_check_at": "2026-12-26T20:27:13.086967+00:00",
   "previous_check_gap_seconds": 300,
   "workflow_run_id": "52002877912",
   "workflow_event": "workflow_dispatch",
-  "last_complete_check_at": "2026-12-26T20:22:15.323130+00:00",
+  "last_complete_check_at": "2026-12-26T20:27:15.295388+00:00",
   "failed_categories": {},
   "known_categories": [
     "/baccarat",
