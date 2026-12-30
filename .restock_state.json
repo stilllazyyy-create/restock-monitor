@@ -27,6 +27,7 @@
     "15065330909552",
     "15065330975088",
     "15065331630448",
+    "15065333563760",
     "15065333596528",
     "15065337069936",
     "15065343164784",
@@ -2053,6 +2054,7 @@
     "115856-midweight-hooded-puffer-iris",
     "115856-midweight-hooded-puffer-khaki",
     "115880-gore-tex-guide-shell-black",
+    "115989-fur-lined-flight-bomber-red",
     "115989-fur-lined-flight-bomber-snow-camo",
     "116599t-big-ol-jean-denim-rinsed-indigo",
     "117319-brushed-cashmere-quarter-zip-burgundy",
@@ -2081,7 +2083,7 @@
     "1975203-peace-increased-zip-hoodie-navy",
     "43080001-stussy-dr-martens-7735-boot-black"
   ],
-  "last_check_at": "2026-12-30T23:20:01.598492+00:00",
+  "last_check_at": "2026-12-30T23:25:01.798998+00:00",
   "workflow_run_id": "52856366605",
   "workflow_event": "workflow_dispatch",
   "check_errors": [
